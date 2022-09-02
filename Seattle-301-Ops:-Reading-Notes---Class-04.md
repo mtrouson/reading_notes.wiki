@@ -1,5 +1,5 @@
 Michael Rouson	
 Date: 09/01/22
+the wide 
 
-
-In the process of troubleshooting it is  important to keep in mind that having an issue may not be just one thing. It can involve multiple factors such as a sluggish system, an error message, and the blue screen. Having a good understanding of how things work and the impact failures can help identify the cause of the problem and come up with a solution. One of the most important factors that you should consider is the end user's experience because they have a snapshot of how things are before, during and after the occurrence. Doing an investigation might help identify the cause of the problem. Creating a troubleshooting process and following it systematically, allows you to go through the process with information gathered from the investigation, leading to what you may suspect is causing the issue. 
+Understanding the functions of Group Policy, and who uses the wide variety of its functions and settings to manage and secure working environments. The capabilities are used and managed by Sysadmins to configure settings on operating systems but the scope of extends beyond operating systems. Group Policy gives Administrators a centralized locations to control and manage access to applications. What privileges you have once you have gained access or even  if you can even access certain user settings. These measures of Group Policies and GPO's are all means of securing a working environment and preventing data breaches. 
