@@ -1,0 +1,6 @@
+Michael Rouson
+Date: 09/07/22
+
+“NGINX is open source software for web serving, reverse proxying, caching, load balancing, media streaming, and more. It started out as a web server designed for maximum performance and stability. In addition to its HTTP server capabilities, NGINX can also function as a proxy server for email (IMAP, POP3, and SMTP) and a reverse proxy and load balancer for HTTP, TCP, and UDP servers.
+
+The goal behind NGINX was to create the fastest web server around, and maintaining that excellence is still a[ central goal of the project](https://www.nginx.com/blog/nginx-open-source-reflecting-back-and-looking-ahead/). NGINX consistently beats Apache and other servers in[ benchmarks measuring web server performance](https://www.rootusers.com/linux-web-server-performance-benchmark-2016-results/). Since the original release of NGINX, however, websites have expanded from simple HTML pages to dynamic, multifaceted content.[ NGINX has grown along with it](https://www.nginx.com/blog/nginx-vs-apache-our-view/) and now supports all the components of the modern Web, including WebSocket, HTTP/2, gRPC, and streaming of multiple video formats (HDS, HLS, RTMP, and others).” (https://www.nginx.com/resources/glossary/nginx/)
